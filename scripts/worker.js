@@ -14,7 +14,7 @@ ensureDir(UPLOAD_DIR);
 ensureDir(RESULT_DIR);
 
 function getOpenAIClient() {
-  const key = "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";
+  const key = process.env.OPENAI_API_KEY;
   if (!key) return null;
   return new OpenAI({ apiKey: key });
 }
